@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none">
+  <!-- Antenna stem -->
+  <line x1="100" y1="28" x2="100" y2="48" stroke="#6366F1" stroke-width="5" stroke-linecap="round"/>
+  <!-- Antenna circle (hollow ring) -->
+  <circle cx="100" cy="20" r="9" stroke="#6366F1" stroke-width="4.5" fill="none"/>
+
+  <!-- Left arm -->
+  <g>
+    <!-- Upper arm -->
+    <line x1="38" y1="118" x2="24" y2="138" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+    <!-- Forearm -->
+    <line x1="24" y1="138" x2="30" y2="155" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+    <!-- Fist -->
+    <rect x="20" y="150" width="18" height="16" rx="5" fill="#6366F1"/>
+  </g>
+
+  <!-- Right arm -->
+  <g>
+    <!-- Upper arm -->
+    <line x1="162" y1="118" x2="176" y2="138" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+    <!-- Forearm -->
+    <line x1="176" y1="138" x2="170" y2="155" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+    <!-- Fist -->
+    <rect x="162" y="150" width="18" height="16" rx="5" fill="#6366F1"/>
+  </g>
+
+  <!-- Left leg -->
+  <line x1="78" y1="180" x2="72" y2="210" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+  <!-- Left foot -->
+  <rect x="60" y="210" width="24" height="12" rx="4" fill="#6366F1"/>
+
+  <!-- Right leg -->
+  <line x1="122" y1="180" x2="128" y2="210" stroke="#6366F1" stroke-width="7" stroke-linecap="round"/>
+  <!-- Right foot -->
+  <rect x="116" y="210" width="24" height="12" rx="4" fill="#6366F1"/>
+
+  <!-- Body (small torso) -->
+  <rect x="72" y="155" width="56" height="30" rx="12" fill="#B8A4FF" stroke="#6B4FCF" stroke-width="3.5"/>
+
+  <!-- Head (large rounded square) — main shape -->
+  <rect x="40" y="45" width="120" height="115" rx="32" fill="#B8A4FF" stroke="#6B4FCF" stroke-width="4"/>
+
+  <!-- Head inner panel (lighter inset) -->
+  <rect x="54" y="58" width="92" height="88" rx="24" fill="#C4B5FF" opacity="0.55"/>
+
+  <!-- Highlight reflections on head (two subtle vertical pills) -->
+  <rect x="72" y="62" width="6" height="18" rx="3" fill="#D8CFFF" opacity="0.7"/>
+  <rect x="84" y="66" width="5" height="12" rx="2.5" fill="#D8CFFF" opacity="0.5"/>
+
+  <!-- Left eye (dark pill, slightly tilted inward) -->
+  <rect x="72" y="95" width="10" height="22" rx="5" fill="#2D2645" transform="rotate(5 77 106)"/>
+
+  <!-- Right eye (dark pill, slightly tilted inward) -->
+  <rect x="118" y="95" width="10" height="22" rx="5" fill="#2D2645" transform="rotate(-5 123 106)"/>
+
+  <!-- Mouth (curved smile, slightly asymmetric) -->
+  <path d="M78 130 Q90 143 108 138 Q116 136 122 130" stroke="#2D2645" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+</svg>
